@@ -1,0 +1,30 @@
+[{
+  "_id": {
+    "$oid": "68afa0f575954ce312737ecb"
+  },
+  "titulo": "Inception",
+  "director": "Christopher Nolan",
+  "año": 2010,
+  "genero": "Ciencia Ficción",
+  "rating": 8.8
+},
+{
+  "_id": {
+    "$oid": "68afa0f575954ce312737ecc"
+  },
+  "titulo": "Interstellar",
+  "director": "Christopher Nolan",
+  "año": 2014,
+  "genero": "Ciencia Ficción",
+  "rating": 8.6
+},
+{
+  "_id": {
+    "$oid": "68afa0f575954ce312737ecd"
+  },
+  "titulo": "The Batman",
+  "director": "Matt Reeves",
+  "año": 2022,
+  "genero": "Acción",
+  "rating": 7.8
+}]
